@@ -218,7 +218,10 @@ footer a{color:inherit}
   </div>
   <div class="done" id="done" hidden></div>
 
-  <footer><a href="/" id="footBack"></a></footer>
+  <footer><a href="/" id="footBack"></a>
+    <!-- Aviso de atribución (AGPL-3.0, términos adicionales en NOTICE.md): no quitar ni esconder. -->
+    <p id="osNote" style="font-size:.72rem;margin-top:14px;opacity:.8"><span id="osTxt"></span> <a href="https://github.com/ClaudiaBITS21/rodo-games" target="_blank" rel="noopener" id="osSrc"></a> · <a href="https://games.rodo.es">games.rodo.es</a></p>
+  </footer>
 </div>
 
 <div class="cartbar" id="cartbar" hidden><span id="cartTxt"></span><a class="btn primary" href="#orderT" id="cartGo"></a></div>
@@ -459,7 +462,7 @@ function renderSummary(){
 function texts(){
   const t=T[lang];
   document.documentElement.lang=lang;
-  $("title").textContent=t.title; $("backBtn").textContent=t.back; $("footBack").textContent=t.footBack; $("intro").textContent=t.intro;
+  $("title").textContent=t.title; $("backBtn").textContent=t.back; $("footBack").textContent=t.footBack; $("osTxt").textContent=lang==="en"?"RODO ₿ Games is open source (AGPL-3.0).":"RODO ₿ Games es código abierto (AGPL-3.0)."; $("osSrc").textContent=lang==="en"?"View source":"Ver el código"; $("intro").textContent=t.intro;
   $("badges").innerHTML=(CFG.PRESALE?`<span class="badge o">${esc(t.presale)}</span>`:"")+t.badges.map(b=>`<span class="badge">${esc(b)}</span>`).join("");
   ["orderT","nameL","mailL","phoneL","placeL","shipL","shipA","shipB","shipC","payL","payA","payB","noteL","optL","fine","send","cartGo","cupL","cupBtn"].forEach(k=>$(k).textContent=t[k]);
   $("lbX").textContent=t.close; $("cupOpt").textContent=t.optL; $("cupBtn").textContent=coupon?t.cupRemove:t.cupBtn;

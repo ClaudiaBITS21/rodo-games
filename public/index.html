@@ -1115,6 +1115,8 @@ body.vadmin .footlinks{display:none}
   </div>
 
   <p class="privnote" id="privNote"></p>
+  <!-- Aviso de atribución (AGPL-3.0, términos adicionales en NOTICE.md): no quitar ni esconder. -->
+  <p class="privnote" id="osNote" style="margin-top:10px"><span id="osTxt"></span> <a href="https://github.com/ClaudiaBITS21/rodo-games" target="_blank" rel="noopener" class="adminlink" id="osSrc"></a> · <a href="https://games.rodo.es" class="adminlink">games.rodo.es</a></p>
   <p class="privnote"><a href="#admin" class="adminlink" id="adminLink"></a></p>
 </div>
 
@@ -5209,6 +5211,8 @@ const Suggest = (()=>{
 // =====================================================================
 T.es.privNote=PRIV.es; T.en.privNote=PRIV.en;
 T.es.adminLink="Entrar como administrador"; T.en.adminLink="Admin sign-in";
+T.es.osTxt="RODO ₿ Games es código abierto (AGPL-3.0)."; T.en.osTxt="RODO ₿ Games is open source (AGPL-3.0).";
+T.es.osSrc="Ver el código"; T.en.osSrc="View source";
 Object.assign(T.es,{shopTag:"Nuevo · físico", shopName:"Rompecabezas de 1000 piezas", shopDesc:"Madera premium. La lista BIP39, el whitepaper y la tapa de The Times del bloque génesis, para armar con las manos.", shopGo:"Ver y encargar"});
 Object.assign(T.en,{shopTag:"New · physical", shopName:"1000-piece jigsaw puzzles", shopDesc:"Premium wood. The BIP39 list, the whitepaper and The Times front page from the genesis block, to build by hand.", shopGo:"See and order"});
 
@@ -5875,7 +5879,7 @@ function applyTexts(){
   $("cSopaName").textContent=t.sopaName; $("cSopaDesc").textContent=t.sopaDesc;
   document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed", b.dataset.lang===lang));
   Acro.texts(); Hang.texts(); Sopa.texts(); applyTexts2(); Reg.texts(); Buzon.texts(); Suggest.texts(); Live.texts(); User.texts(); Stats.texts(); Tour.texts();
-  $("adminLink").textContent=t.adminLink;
+  $("adminLink").textContent=t.adminLink; $("osTxt").textContent=t.osTxt; $("osSrc").textContent=t.osSrc;
   ["shopTag","shopName","shopDesc","shopGo"].forEach(k=>$(k).textContent=t[k]);
   if(view==="admin") return setTitle("Administración");
   if(view==="stats") return setTitle(t.stTitle);

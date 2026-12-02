@@ -2,6 +2,20 @@
 
 Juegos de palabras bitcoiners: acróstico, ahorcado, sopa de letras, criptograma, anagrama y Semilla perdida (lista BIP39). Castellano e inglés.
 
+**Sitio oficial: https://games.rodo.es**
+
+## Licencia: código abierto con atribución obligatoria
+
+El código es libre bajo la **AGPL-3.0** ([`LICENSE`](LICENSE)) con términos adicionales ([`NOTICE.md`](NOTICE.md)). En corto, si lo usás o lo modificás:
+
+1. **Tenés que dar crédito y enlazar a https://games.rodo.es**: "Basado en RODO ₿ Games — games.rodo.es", visible en la portada de tu versión y en tu README. La línea del pie que ya trae el sitio cumple: no la saques.
+2. Si publicás tu versión en la web, tenés que ofrecer su código fuente bajo la misma licencia.
+3. Los nombres y logos (RODO ₿ Games, Bitcoin.AR) y las imágenes de `public/img/` no están incluidos: usá los tuyos y no te presentes como el sitio oficial.
+
+*Open source under AGPL-3.0 with required attribution: any copy or fork must visibly credit and link to https://games.rodo.es. See [`NOTICE.md`](NOTICE.md).*
+
+## Cómo está armado
+
 Es una sola página (`public/index.html`) servida por **Firebase Hosting**, con **Firestore** para las partidas numeradas y el ranking, y **autenticación anónima** para identificar a cada jugador sin pedirle registro.
 
 ```
